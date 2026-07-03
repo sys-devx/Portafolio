@@ -4,6 +4,15 @@ body{
     padding: 0%;
     font-family: 'Roboto';
 }
+p{
+    font-family: 'Montserrat';
+}
+h3{
+    color: #ff9220;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 500;
+}
 /*Barra Superior*/
 .barra-top{
     width: 100%;
@@ -113,6 +122,20 @@ body{
     margin: auto;
     margin: 0;
     padding: 10px;
+}
+.frase-serv{
+    font-weight: 300;
+}
+.boton-contacto{
+    background-color: white;
+    border: 2px solid #ff9220;
+    padding: 15px 18px;
+}
+a{
+    text-decoration: none;
+    color: #ff9220;
+    font-family: 'Montserrat';
+    font-weight: 500;
 }
 #final{
     color: #ff9220;
