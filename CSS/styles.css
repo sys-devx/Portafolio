@@ -1,0 +1,122 @@
+body{
+    background: white;
+    margin: 0;
+    padding: 0%;
+    font-family: 'Roboto';
+}
+/*Barra Superior*/
+.barra-top{
+    width: 100%;
+}
+.caja-principal{
+    background: white;
+    width: 100%;
+    height: 50px;
+    display: flex;/*1.Sirve para alinear varios objetos dentro de una misma de manera ordenada*/ 
+    justify-content: space-between;/* 2. Separa los elementos de la misma caja*/
+    align-items: center;/* 3. Centra los elementos verticalmente*/
+    font-size: 14px;
+    border-bottom: 1px solid #ff9220;/*Línea*/
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 10px;
+}
+.gmail{
+    color: #ff9220;
+    margin: 0%;
+    font-weight: 500;
+}
+.caja-login{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo{
+    margin: 0%;
+    padding-right: 1px;
+}
+.login{
+    color: #ff9220;
+    margin: 0%;
+    text-align: right;
+    padding-right: 100px;
+    font-weight: 500;
+}
+/*Barra de navegación y secciones*/
+.caja-secciones-principal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.caja-secciones{
+    color: #ff9220;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-right: 110px;
+}
+.nombre-marca{
+    color: #ff9220;
+    font-weight: 700;
+    text-align: left;
+    font-size: 20px;
+    padding-left: 100px;
+}
+/*Primer Slogan*/
+.caja-slogan{
+    background-color:  #fffbc5;
+    padding: 80px;
+}
+.slogan{
+    color: #ff9220;
+    text-align: center;
+    font-size: 70px;
+    margin: auto; /*El espacio que sobra a los lados se reparte igual, centrándola*/
+    max-width: 800px; /*La caja mide maximo 800px*/
+    font-weight: 500;
+}
+.img-banner{
+    width: 100%;
+    height: 700px;
+    object-fit: cover; /*La imagen se compacta a la caja y no se ve distorsionado*/
+    display: block;
+}
+/*Segundo Slogan*/
+.caja-slogan2{
+    background-color: #ff9220;
+    padding: 100px;
+}
+.slogan2{
+    color: #fffbc5;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 60px;
+    max-width: 650px;
+    font-weight: 500;
+}
+.slogan2-1{
+    color: #fffbc5;
+    text-align: center;
+    font-size: 18px;
+    font-style: italic;
+}
+/*Servicios*/
+.servicios{
+    text-align: center;
+    font-family: 'Montserrat';
+}
+.img-servicios{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    margin: 0;
+    padding: 10px;
+}
+#final{
+    color: #ff9220;
+    font-family: 'Montserrat';
+    font-size: 15px;
+    text-align: center;
+}
