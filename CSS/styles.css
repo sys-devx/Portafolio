@@ -1,22 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pliant:ital,wght@0,100..900;1,100..900&family=Questrial&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --color-1: #ff9220;
+    --color-2: #ffc31b;
+    --color-3: #ffef53;
+    --color-4: #fffb93;
+    --color-5: #fffbc5;
+}
+
 body{
     background: white;
     margin: 0;
-    padding: 0%;
-    font-family: 'Roboto';
+    padding: 0;
+    font-family: 'Questrial';
 }
+
 p{
-    font-family: 'Montserrat';
+    font-family: 'Questrial';
 }
+
 h3{
-    color: #ff9220;
+    color: var(--color-1);
     text-align: center;
     font-size: 32px;
     font-weight: 500;
 }
+
 /*Barra Superior*/
 .barra-top{
     width: 100%;
+    border-bottom: 1px solid var(--color-1);
 }
+
 .caja-principal{
     background: white;
     width: 100%;
@@ -25,121 +40,379 @@ h3{
     justify-content: space-between;/* 2. Separa los elementos de la misma caja*/
     align-items: center;/* 3. Centra los elementos verticalmente*/
     font-size: 14px;
-    border-bottom: 1px solid #ff9220;/*Línea*/
     max-width: 1200px;
     margin: 0 auto;
-    padding: 10px 10px;
+    padding: 0px 100px;
+    box-sizing: border-box;
 }
-.gmail{
-    color: #ff9220;
-    margin: 0%;
-    font-weight: 500;
-}
-.caja-login{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-.logo{
-    margin: 0%;
-    padding-right: 1px;
-}
-.login{
-    color: #ff9220;
-    margin: 0%;
-    text-align: right;
-    padding-right: 100px;
-    font-weight: 500;
-}
-/*Barra de navegación y secciones*/
+
+/*Barra de navegación Sticky*/
 .caja-secciones-principal{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 25px 100px;
 }
+
+.nombre-marca{
+    color: var(--color-1);
+    font-weight: 700;
+    font-size: 20px;
+    padding-left: 0;
+    margin: 0;
+}
+
 .caja-secciones{
-    color: #ff9220;
-    font-weight: 500;
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding-right: 110px;
+    gap: 20px;
+    padding-right: 0;
 }
-.nombre-marca{
-    color: #ff9220;
-    font-weight: 700;
-    text-align: left;
-    font-size: 20px;
-    padding-left: 100px;
+
+.caja-secciones a{
+    color: var(--color-1);
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
+
+.caja-secciones a:hover {
+    color: var(--color-2);
+}
+
 /*Primer Slogan*/
 .caja-slogan{
-    background-color:  #fffbc5;
-    padding: 80px;
+    background-color:  var(--color-5);
+    padding: 110px 20px;
 }
+
 .slogan{
-    color: #ff9220;
+    color: var(--color-1);
     text-align: center;
     font-size: 70px;
     margin: auto; /*El espacio que sobra a los lados se reparte igual, centrándola*/
     max-width: 800px; /*La caja mide maximo 800px*/
-    font-weight: 500;
+    font-weight: 800;
 }
+
 .img-banner{
     width: 100%;
-    height: 700px;
+    height: 650px;
     object-fit: cover; /*La imagen se compacta a la caja y no se ve distorsionado*/
     display: block;
 }
+
 /*Segundo Slogan*/
 .caja-slogan2{
-    background-color: #ff9220;
-    padding: 100px;
+    background-color: var(--color-1);
+    padding: 150px 20px;
 }
+
 .slogan2{
-    color: #fffbc5;
+    color: var(--color-5);
     text-align: center;
-    margin: 0 auto;
-    font-size: 60px;
-    max-width: 650px;
-    font-weight: 500;
-}
-.slogan2-1{
-    color: #fffbc5;
-    text-align: center;
-    font-size: 18px;
-    font-style: italic;
-}
-/*Servicios*/
-.servicios{
-    text-align: center;
-    font-family: 'Montserrat';
-}
-.img-servicios{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    font-size: 70px;
     margin: auto;
-    margin: 0;
-    padding: 10px;
+    max-width: 800px;
+    font-weight: 800;
 }
+
+.slogan2-1{
+    color: var(--color-5);
+    text-align: center;
+    font-size: 20px;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+/*Sección de Servicios - Cuadrícula(3 Columnas)*/
+#servicios{
+    text-align: center;
+    font-family: 'Questrial';
+    width: 100%;
+    margin: 0;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
 .frase-serv{
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.boton-contacto{
+    display: inline-block;
+    background-color: white;
+    border: 2px solid var(--color-1);
+    color: var(--color-1);
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-bottom: 50px;
+    transition: all 0.3s ease;
+}
+
+.boton-contacto:hover{
+    background-color: var(--color-1);
+    color: white;
+}
+
+/*CSS Grid de 3 columnas*/
+.row{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);/*columns de igual ancho*/
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 80px;
+}
+
+.col{
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.col:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 50px rgba(0, 0, 0, 0.1);
+}
+
+.img-fluid{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.col h3{
+    font-size: 20px;
+    margin: 10px 0 5px 0;
+}
+
+.col h2{
+    font-size: 15px;
+    color: #444;
+    margin: 5px 0 10px 0;
     font-weight: 300;
 }
-.boton-contacto{
+
+.col p{
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+    font-weight: 100;
+}
+
+/*Presentación de Animaciones*/
+
+#portafolio{
+    margin: auto;
+}
+
+.row_multi_1{
+    padding: 100px 0;
+}
+
+.row_multi_2{
+    padding: 150px 0;;
+}
+
+.row_multi_1{
+    background-color: var(--color-5);
+}
+
+.row_multi_2{
     background-color: white;
-    border: 2px solid #ff9220;
-    padding: 15px 18px;
 }
-a{
-    text-decoration: none;
-    color: #ff9220;
-    font-family: 'Montserrat';
-    font-weight: 500;
+
+.row_contenido{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: center;
 }
-#final{
-    color: #ff9220;
-    font-family: 'Montserrat';
+
+.col_texto{
+    text-align: left;
+}
+
+.col_texto h3{
+    font-size: 70px;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.col_texto h2{
+    color: var(--color-2);
+    font-weight: 100;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.col_texto p{
     font-size: 15px;
+    line-height: 1.5;
+}
+
+.col_video{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.col_video .vid-fluid{
+    width: 100%;
+    max-width: 350px;
+    max-height: 350px;
+    height: auto;
+    display: block;
+    margin: 0;
+}
+
+.col_video_1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.col_video_1 .vid-fluid{
+    width: 100%;
+    width: 350px;
+    height: 350px;
+    margin: 0;
+}
+
+/*Pie de página*/
+.contacto{
+    width: 100%;
+    padding: 20px 20px 20px 20px;
+    background-color: white;
+}
+
+.contacto_container{
+    max-width: 1100px;
+    margin: 0 auto;
+    margin-top: 40px;
+    margin-bottom: 100px;
+    display: grid;
+    gap: 50px;
+    padding-left: 50px;
+    grid-template-columns: 1fr 1fr ;
+}
+
+.col_contacto p{
+    text-decoration: none;
+    color: var(--color-1);
+}
+.col_contacto p:hover{
+    color: var(--color-3);
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.titulo_formulario{
+    color: var(--color-1);
+    font-size: 22px;
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo label{
+    font-family: 'Questrial';
+    font-size: 15px;
+    color: var(--color-1);
+}
+
+.campo input{
+    font-size: 15px;
+    border: 1px solid var(--color-1);
+    height: 50px;
+}
+
+.campo ::placeholder{
+    color: var(--color-1);
+    padding-left: 4px;
+}
+
+.campo1 label{
+    font-family: 'Questrial';
+    font-size: 15px;
+    color: var(--color-1);
+}
+
+.campo1{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo1 input,
+.campo1 textarea{
+    font-size: 15px;
+    border: 1px solid var(--color-1);
+    height: 80px;
+}
+
+.campo1 ::placeholder{
+    color: var(--color-1);
+    padding-left: 4px;
+}
+
+.campo button{
+    background-color: var(--color-1);
+    color: white;
+    font-family: 'Questrial';
+    font-size: 15px;
+    border: var(--color-1);
+    padding: 10px 20px ;
+    border-radius: 5px;
+}
+
+.rrss img{
+    width: 30px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.rrss img:hover{
+    transform: scale(1.1);
+}
+
+footer{
+    padding: 20px;
+}
+
+#final{
+    color: var(--color-1);
+    font-family: 'Questrial';
+    font-size: 14px;
     text-align: center;
+    margin: 0;
 }

@@ -3,63 +3,168 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Portafolio</title>
-
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pliant:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
+        <title>Kurin</title>
         <link rel="stylesheet" href="CSS/styles.css">
+
     </head>
     <body>
-        <header>
-            <!--Barra Superior-->
-            <div class="barra-top">
-                <div class="caja-principal">
-                    <p class="gmail">kurim.pe@gmail.com</p>
-                <div class="caja-login">
-                    <img class="logo" src="Imagenes/login.webp" alt="Log in" width="30">
-                    <p class="login">Inicia sesión</p>
-                </div>
-            </div>
-        </div>
+
+        <!--Encabezado con barra fija-->
         <!--Barra de navegación y secciones-->
-            <div class="caja-secciones-principal">
-                <p class="nombre-marca">Kurim</p>
-            <div class="caja-secciones">
-                <p>Inicio</p>
-                <p>Portafolio</p>
+        <header class="caja-secciones-principal">
+            <p class="nombre-marca">Kurin</p>
+                <nav class="caja-secciones">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#servicios">Servicios</a>
+                    <a href="#portafolio">Portafolio</a>
+                </nav>
             </div>
-        </div>
+        </header>
+
+        <main id="inicio">
         <!--Primer Slogan-->
-                <div class="caja-slogan">
-                <p class="slogan">Cree en tu dirección. Se hará posible.</p>
-        </div>
-        <!--Segundo Slogan-->
-            <div class="caja-logo">
+            <section class="caja-slogan">
+                <h1 class="slogan">Cree en tu dirección. Se hará posible.</h1>
+            </section>
+
+        <!--Banner con Logo-->
+            <section class="caja-logo">
                 <img class="img-banner" src="Imagenes/logo-kurim.avif" alt="Logo de la marca">
-        </div>
-            <div class="caja-slogan2">
+            </section>
+
+        <!--Segundo Slogan-->
+            <section class="caja-slogan2">
                 <p class="slogan2">Destácate, una marca sin rumbo es una marca sin éxito.</p>
                 <p class="slogan2-1">Consigamos la diferencia</p>
-        </div>
-        <!--Caja de Servicios-->
-        <div class="servicios">
-            <h3>Mis servicios</h3>
-            <p class="frase-serv">Diseña un impacto duradero</p>
-            <button class="boton-contacto"><a target="_blank" rel="noopener noreferrer" href="https://api.whatsapp.com/send/?phone=902601782&text&type=phone_number&app_absent=0">Contactame</a></button>
-            <div class="img-servicios">
-                <img src="Imagenes/serv1.avif" alt="Servicio 1" width="500px">
-                <img src="Imagenes/serv2.avif" alt="Servicio 1" width="500px">
-                <img src="Imagenes/serv3.avif" alt="Servicio 1" width="500px">
-            </div>
-        </div>
-        
+            </section>
+
+        <!--Caja de Servicios(3 columnas)-->
+            <section id="servicios">
+                <div class="container">
+                    <h3>Mis servicios</h3>
+                    <p class="frase-serv">Diseño con un impacto duradero</p>
+                    <a class="boton-contacto" target="_blank" rel="noopener noreferrer" href="https://api.whatsapp.com/send/?phone=902601782&text&type=phone_number&app_absent=0">Contáctame</a>
+                    
+                    <!--Contenedor Grid con 3 columnas-->
+                    <div class="row">
+                        <div class="col">
+                            <img src="Imagenes/serv1.avif" alt="Servicio 1" class="img-fluid">
+                            <h3>Diseño gráfico</h3>
+                            <h2>Llame la atención</h2>
+                            <p>Valle publicitario elaborado de la marca Braedt con el tema de ¨Compartiendo más en familia¨.</p>
+                        </div>
+
+                        <div class="col">
+                            <img src="Imagenes/serv2.avif" alt="Servicio 2" class="img-fluid">
+                            <h3>Social media</h3>
+                            <h2>Impulse su marca</h2>
+                            <p>Contenido de la red social instagram de la marca Lavalet.</p>
+                        </div>
+
+                            <div class="col">    
+                            <img src="Imagenes/serv3.avif" alt="Servicio 3" class="img-fluid">
+                            <h3>Posters</h3>
+                            <h2>Plasma tu marca</h2>
+                            <p>Posters elaborados de la marca Lavalet con el tema de vino tinto dulce y rose dulce.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+                    <!--Multimedia-->
+                <section id="portafolio">
+                    <div class="row_multi_1">
+                        <div class="row_contenido">
+                            <div class="col_texto">
+                                <h3 class="titulo-principal">Post animado</h3>
+                                <h2 class="titulo-seccion">Obtenga más clientes</h2>
+                                <p class="descripcion">Animación elaborado de la marca Multident con el tema de "4 tips para cuidar los dientes".</p>
+                            </div>
+                            <div class="col_video">
+                                <video class="vid-fluid" controls src="Video/4 Tips para cuidar los dientes.mp4" alt="Animación 1"></video>
+                            </div>
+                        </div>
+                    </div>
+
+                        <div class="row_multi_2">
+                        <div class="row_contenido">
+                            <div class="col_texto">
+                                <h3 class="titulo-principal">Video</h3>
+                                <h2 class="titulo-seccion">Compromiso con la calidad</h2>
+                                <p class="descripcion">Video elaborado de la marca Multident como información de la marca.</p>
+                            </div>
+                            <div class="col_video_1">
+                                <video  class="vid-fluid" controls src="Video/Video Multident.mp4" alt="Animación 2"></video>
+                            </div>
+                        </div>
+                        </div>
+
+                        <div class="row_multi_1">
+                        <div class="row_contenido">
+                            <div class="col_texto">
+                                <h3 class="titulo-principal">Post animado</h3>
+                                <h2 class="titulo-seccion">Satisfacción garantizada</h2>
+                                <p class="descripcion">Animación elaborado de la marca Multident con el tema de "Bicarbonato, cuidado de los dientes".</p>
+                            </div>
+                            <div class="col_video">
+                                <video  class="vid-fluid" controls src="Video/Bicarbonato, cuidado de los dientes.mp4" alt="Animación 3"></video>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </section>
+        </main>
 
 
-        </header>
-            <footer>
-        <p id="final">©2026 por Katherine Gonzales</p>
+        <footer class="contacto">
+            <div class="contacto_container">
+
+                <div class="col_contacto">
+                    <p class="correo">kurin.pe@gmail.com</p>
+                
+                    <div class="rrss">
+                        <a target="_blank" rel="noopener noreferrer" href="https://web.facebook.com/Kurin.pe/">
+                        <img src="Imagenes/facebook-icon.png" alt="Facebook">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col_formulario" action="https://formspree.io/f/xljrnpyy" method="POST">
+                    <form class="formulario">
+
+                        <p class="titulo_formulario">𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼¡Solicita tu cotización!𓇼 ⋆.˚ 𓆉 𓆝 𓆡⋆.˚ 𓇼</p>
+
+                        <div class="campo">
+                        <label for="Nombre">Nombre</label>
+                        <input type="text" name="nombre" placeholder="Ingresa tu nombre" required>
+                        </div>
+
+                        <div class="campo">
+                        <label for="Apellidos">Apellido</label>
+                        <input type="text" name="apellido" placeholder="Ingresa tu apellido" required>
+                        </div>
+
+                        <div class="campo">
+                        <label for="Email">Email</label>
+                        <input type="text" name="email" placeholder="Ingresa tu email" required>
+                        </div>
+
+                        <div class="campo">
+                        <label for="Nombre">Asunto</label>
+                        <input type="text" name="asunto" placeholder="Escribe el asunto" required>
+                        </div>
+
+                        <div class="campo1">
+                        <label for="Mensaje">Mensaje</label>
+                        <textarea type="text" name="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        </div>
+                        
+                        <div class="campo">
+                        <button type="submit">Enviar</button>
+                        </div>
+                        </form>
+                    </div>
+                </div>
+                <p id="final">©2026 por Katherine Gonzales</p>
         </footer>
     </body>
 </html> 
